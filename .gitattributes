@@ -1,0 +1,24 @@
+# Normalize line endings and mark binary files
+# Keep LF in the repository and let clients convert as configured
+* text=auto
+
+# Force LF for common web text files
+*.js    text eol=lf
+*.jsx   text eol=lf
+*.ts    text eol=lf
+*.tsx   text eol=lf
+*.css   text eol=lf
+*.html  text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.yml   text eol=lf
+
+# Images and other binary files
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+
+# End of file
